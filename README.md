@@ -69,11 +69,12 @@ Contributions are welcome! Feel free to open an issue or submit a pull request.
 3. Commit your changes (`git commit -m "Add new feature"`)
 4. Push to the branch (`git push origin feature-name`)
 5. Open a Pull Request
+6. This is my main branch in github
 
 ## License
 
 This project is licensed under the MIT License - see the `LICENSE` file for details.
 
 
-this is my login branch.
+
 
